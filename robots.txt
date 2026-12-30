@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hasanshihab2025.github.io/Flutter-project/sitemap.xml
